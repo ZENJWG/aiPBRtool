@@ -1,0 +1,12 @@
+# Downloaded dependencies and local setup cache
+/ComfyUI_windows_portable/
+/models/
+/.setup-cache/
+# Python / local caches
+__pycache__/
+*.py[cod]
+# Common local output and model cache
+/output/
+/outputs/
+/backups/
+.env
